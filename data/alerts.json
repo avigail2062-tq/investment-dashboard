@@ -1,5 +1,18 @@
 {
-  "lastUpdated": "2026-11-30T15:58:13.196986+00:00",
-  "activeAlerts": [],
+  "lastUpdated": "2026-12-01T02:58:22.160915+00:00",
+  "activeAlerts": [
+    {
+      "id": "alert-crwd-price_surge-20261201",
+      "ticker": "CRWD",
+      "type": "price_surge",
+      "severity": "info",
+      "titleHe": "CRWD — עלייה חדה",
+      "messageHe": "CRWD עלתה 8.31% היום. שקול לקחת רווחים חלקיים.",
+      "value": 8.31,
+      "threshold": null,
+      "timestamp": "2026-12-01T02:58:18.452094+00:00",
+      "dismissed": false
+    }
+  ],
   "alertHistory": []
 }
