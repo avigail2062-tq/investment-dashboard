@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T22:57:41.590244+00:00",
+  "lastUpdated": "2026-12-02T11:09:14.659307+00:00",
   "signals": [
     {
       "ticker": "NVDA",
@@ -76,7 +76,7 @@
           "trendHe": "ניטראלי"
         },
         "volume": {
-          "ratio": 0.78,
+          "ratio": 0.81,
           "trend": "normal",
           "trendHe": "רגיל"
         }
@@ -99,22 +99,22 @@
     },
     {
       "ticker": "LMT",
-      "signal": "HOLD",
-      "signalHe": "החזק",
-      "momentumScore": 6,
-      "confidence": "low",
-      "confidenceHe": "נמוכה",
+      "signal": "BUY",
+      "signalHe": "קנייה",
+      "momentumScore": 7,
+      "confidence": "medium",
+      "confidenceHe": "בינונית",
       "analysis": {
         "rsi": {
-          "value": 54.3,
+          "value": 55.7,
           "interpretation": "neutral",
           "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": -0.099,
-          "trend": "bearish",
-          "trendHe": "דובי",
-          "crossover": false
+          "histogram": 0.127,
+          "trend": "bullish",
+          "trendHe": "שורי",
+          "crossover": true
         },
         "movingAverages": {
           "priceVsSma20": "above",
@@ -124,23 +124,23 @@
           "trendHe": "שורי"
         },
         "volume": {
-          "ratio": 1.0,
+          "ratio": 1.08,
           "trend": "normal",
           "trendHe": "רגיל"
         }
       },
-      "support": 561.85,
-      "resistance": 647.24,
+      "support": 558.54,
+      "resistance": 643.42,
       "dayTradeIdea": {
-        "entry": 594.35,
-        "target": 610.68,
-        "stopLoss": 586.19,
+        "entry": 594.38,
+        "target": 610.62,
+        "stopLoss": 586.26,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 591.09,
-        "target": 640.07,
-        "stopLoss": 574.76,
+        "entry": 591.13,
+        "target": 639.84,
+        "stopLoss": 574.89,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
@@ -186,9 +186,9 @@
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 197.83,
-        "target": 212.13,
-        "stopLoss": 193.06,
+        "entry": 197.82,
+        "target": 212.14,
+        "stopLoss": 193.05,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
@@ -220,7 +220,7 @@
           "trendHe": "שורי"
         },
         "volume": {
-          "ratio": 0.73,
+          "ratio": 0.79,
           "trend": "normal",
           "trendHe": "רגיל"
         }
@@ -268,7 +268,7 @@
           "trendHe": "ניטראלי"
         },
         "volume": {
-          "ratio": 0.86,
+          "ratio": 0.87,
           "trend": "normal",
           "trendHe": "רגיל"
         }
@@ -316,7 +316,7 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.79,
+          "ratio": 0.81,
           "trend": "normal",
           "trendHe": "רגיל"
         }
@@ -364,7 +364,7 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.86,
+          "ratio": 0.87,
           "trend": "normal",
           "trendHe": "רגיל"
         }
@@ -412,7 +412,7 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.75,
+          "ratio": 0.82,
           "trend": "normal",
           "trendHe": "רגיל"
         }
@@ -468,22 +468,22 @@
       "support": 370.4,
       "resistance": 594.0,
       "dayTradeIdea": {
-        "entry": 451.84,
-        "target": 491.38,
+        "entry": 451.83,
+        "target": 491.39,
         "stopLoss": 432.06,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 443.93,
-        "target": 562.57,
-        "stopLoss": 404.38,
+        "entry": 443.92,
+        "target": 562.59,
+        "stopLoss": 404.37,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
     }
   ],
   "marketSentiment": {
-    "vix": 19.26,
+    "vix": 19.8,
     "vixInterpretation": "normal",
     "vixInterpretationHe": "רגיל",
     "sp500Trend": "neutral",
