@@ -1,16 +1,28 @@
 {
-  "lastUpdated": "2026-12-05T02:00:14.947280+00:00",
+  "lastUpdated": "2026-12-07T15:57:53.077958+00:00",
   "activeAlerts": [
     {
-      "id": "alert-noc-rsi_overbought-20261205",
+      "id": "alert-noc-rsi_overbought-20261207",
       "ticker": "NOC",
       "type": "rsi_overbought",
       "severity": "warning",
       "titleHe": "NOC — RSI באזור קניית יתר",
-      "messageHe": "RSI ב-70.5 — אזור קניית יתר. שקול לקחת רווחים חלקיים.",
-      "value": 70.5,
+      "messageHe": "RSI ב-70.9 — אזור קניית יתר. שקול לקחת רווחים חלקיים.",
+      "value": 70.9,
       "threshold": 70,
-      "timestamp": "2026-12-05T02:00:09.934732+00:00",
+      "timestamp": "2026-12-07T15:57:47.770658+00:00",
+      "dismissed": false
+    },
+    {
+      "id": "alert-crwd-price_drop-20261207",
+      "ticker": "CRWD",
+      "type": "price_drop",
+      "severity": "danger",
+      "titleHe": "CRWD — ירידת מחיר חריגה",
+      "messageHe": "CRWD ירדה 8.06% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -8.06,
+      "threshold": null,
+      "timestamp": "2026-12-07T15:57:48.700390+00:00",
       "dismissed": false
     }
   ],
