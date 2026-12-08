@@ -1,28 +1,28 @@
 {
-  "lastUpdated": "2026-12-07T15:57:53.077958+00:00",
+  "lastUpdated": "2026-12-08T02:28:47.762402+00:00",
   "activeAlerts": [
     {
-      "id": "alert-noc-rsi_overbought-20261207",
-      "ticker": "NOC",
-      "type": "rsi_overbought",
-      "severity": "warning",
-      "titleHe": "NOC — RSI באזור קניית יתר",
-      "messageHe": "RSI ב-70.9 — אזור קניית יתר. שקול לקחת רווחים חלקיים.",
-      "value": 70.9,
-      "threshold": 70,
-      "timestamp": "2026-12-07T15:57:47.770658+00:00",
+      "id": "alert-nvda-price_drop-20261208",
+      "ticker": "NVDA",
+      "type": "price_drop",
+      "severity": "danger",
+      "titleHe": "NVDA — ירידת מחיר חריגה",
+      "messageHe": "NVDA ירדה 5.72% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -5.72,
+      "threshold": null,
+      "timestamp": "2026-12-08T02:28:39.431972+00:00",
       "dismissed": false
     },
     {
-      "id": "alert-crwd-price_drop-20261207",
+      "id": "alert-crwd-price_drop-20261208",
       "ticker": "CRWD",
       "type": "price_drop",
       "severity": "danger",
       "titleHe": "CRWD — ירידת מחיר חריגה",
-      "messageHe": "CRWD ירדה 8.06% היום. בדוק את הסיבה ושקול פעולה.",
-      "value": -8.06,
+      "messageHe": "CRWD ירדה 8.17% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -8.17,
       "threshold": null,
-      "timestamp": "2026-12-07T15:57:48.700390+00:00",
+      "timestamp": "2026-12-08T02:28:43.725908+00:00",
       "dismissed": false
     }
   ],
