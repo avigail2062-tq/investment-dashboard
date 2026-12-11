@@ -1,70 +1,70 @@
 {
-  "lastUpdated": "2026-12-10T19:59:52.806997+00:00",
+  "lastUpdated": "2026-12-11T06:03:47.217460+00:00",
   "updateSource": "Yahoo Finance via yfinance",
   "macro": {
     "sp500": {
-      "price": 7064.98,
-      "change": -193.09,
-      "changePct": -2.66
+      "price": 7046.57,
+      "change": -211.5,
+      "changePct": -2.91
     },
     "vix": {
-      "price": 25.55,
-      "change": 4.82,
-      "changePct": 23.25
+      "price": 26.23,
+      "change": 5.5,
+      "changePct": 26.53
     },
     "gold": {
-      "price": 3724.7,
-      "change": -77.1,
-      "changePct": -2.03
+      "price": 3677.7,
+      "change": -68.1,
+      "changePct": -1.82
     },
     "wti": {
-      "price": 81.61,
-      "change": -0.4,
-      "changePct": -0.49
+      "price": 79.38,
+      "change": -2.53,
+      "changePct": -3.09
     },
     "brent": {
-      "price": 89.85,
-      "change": 0.15,
-      "changePct": 0.17
+      "price": 87.54,
+      "change": -2.64,
+      "changePct": -2.93
     }
   },
   "stocks": {
     "NVDA": {
-      "price": 126.18,
+      "price": 125.57,
       "previousClose": 132.82,
-      "change": -6.64,
-      "changePct": -5.0,
+      "change": -7.25,
+      "changePct": -5.46,
       "dayHigh": 132.89,
-      "dayLow": 125.41,
-      "volume": 195439071,
-      "avgVolume20d": 362371528,
-      "marketCap": 3046989103104,
-      "pe": 13.3,
+      "dayLow": 125.08,
+      "volume": 265929300,
+      "avgVolume20d": 365896040,
+      "marketCap": 3032138645504,
+      "pe": 14.0,
       "technicals": {
-        "rsi14": 31.29,
-        "sma20": 147.51,
-        "sma50": 186.65,
+        "rsi14": 31.08,
+        "sma20": 147.48,
+        "sma50": 186.64,
         "sma200": 199.98,
-        "ema12": 141.44,
-        "ema26": 156.49,
-        "macdLine": -15.05,
-        "macdSignal": -14.7,
-        "macdHistogram": -0.35,
-        "volumeRatio": 0.54
+        "ema12": 141.35,
+        "ema26": 156.45,
+        "macdLine": -15.1,
+        "macdSignal": -14.71,
+        "macdHistogram": -0.39,
+        "volumeRatio": 0.73
       },
       "priceHistory5d": [
         138.81,
         130.87,
         129.86,
         132.82,
-        126.18
+        125.57
       ],
       "macdHistory5d": [
         1.145,
         0.328,
         -0.134,
         -0.094,
-        -0.354
+        -0.394
       ],
       "allocation": 5400,
       "portfolioPct": 12,
@@ -73,41 +73,41 @@
       "name": "NVIDIA"
     },
     "AVGO": {
-      "price": 324.63,
+      "price": 322.66,
       "previousClose": 316.37,
-      "change": 8.26,
-      "changePct": 2.61,
+      "change": 6.29,
+      "changePct": 1.99,
       "dayHigh": 345.7,
-      "dayLow": 322.83,
-      "volume": 36179978,
-      "avgVolume20d": 30487688,
-      "marketCap": 1549424787456,
-      "pe": 41.2,
+      "dayLow": 322.03,
+      "volume": 56953700,
+      "avgVolume20d": 31526375,
+      "marketCap": 1540259446784,
+      "pe": 40.9,
       "technicals": {
-        "rsi14": 49.23,
-        "sma20": 327.52,
-        "sma50": 334.5,
-        "sma200": 366.14,
-        "ema12": 322.42,
-        "ema26": 326.43,
-        "macdLine": -4.01,
-        "macdSignal": -3.98,
-        "macdHistogram": -0.03,
-        "volumeRatio": 1.19
+        "rsi14": 48.55,
+        "sma20": 327.42,
+        "sma50": 334.46,
+        "sma200": 366.13,
+        "ema12": 322.12,
+        "ema26": 326.28,
+        "macdLine": -4.17,
+        "macdSignal": -4.01,
+        "macdHistogram": -0.15,
+        "volumeRatio": 1.81
       },
       "priceHistory5d": [
         317.18,
         310.22,
         312.04,
         316.37,
-        324.63
+        322.66
       ],
       "macdHistory5d": [
         1.385,
         0.129,
         -0.515,
         -0.581,
-        -0.028
+        -0.154
       ],
       "allocation": 4050,
       "portfolioPct": 9,
@@ -116,41 +116,41 @@
       "name": "Broadcom"
     },
     "LMT": {
-      "price": 623.22,
+      "price": 618.35,
       "previousClose": 621.81,
-      "change": 1.41,
-      "changePct": 0.23,
+      "change": -3.46,
+      "changePct": -0.56,
       "dayHigh": 624.99,
       "dayLow": 616.63,
-      "volume": 343509,
-      "avgVolume20d": 1087490,
-      "marketCap": 143967862784,
-      "pe": 22.2,
+      "volume": 737900,
+      "avgVolume20d": 1107210,
+      "marketCap": 142841708544,
+      "pe": 22.1,
       "technicals": {
-        "rsi14": 61.27,
-        "sma20": 598.06,
-        "sma50": 577.22,
-        "sma200": 558.75,
-        "ema12": 611.56,
-        "ema26": 599.75,
-        "macdLine": 11.8,
-        "macdSignal": 9.61,
-        "macdHistogram": 2.19,
-        "volumeRatio": 0.32
+        "rsi14": 59.0,
+        "sma20": 597.82,
+        "sma50": 577.12,
+        "sma200": 558.73,
+        "ema12": 610.81,
+        "ema26": 599.39,
+        "macdLine": 11.41,
+        "macdSignal": 9.53,
+        "macdHistogram": 1.88,
+        "volumeRatio": 0.67
       },
       "priceHistory5d": [
         627.11,
         618.24,
         623.01,
         621.81,
-        623.22
+        618.35
       ],
       "macdHistory5d": [
         2.874,
         2.762,
         2.78,
         2.493,
-        2.189
+        1.878
       ],
       "allocation": 4500,
       "portfolioPct": 10,
@@ -159,41 +159,41 @@
       "name": "Lockheed Martin"
     },
     "RTX": {
-      "price": 205.1,
+      "price": 204.72,
       "previousClose": 205.62,
-      "change": -0.52,
-      "changePct": -0.26,
+      "change": -0.9,
+      "changePct": -0.44,
       "dayHigh": 205.78,
       "dayLow": 202.77,
-      "volume": 2058805,
-      "avgVolume20d": 3871985,
-      "marketCap": 276750008320,
-      "pe": 33.0,
+      "volume": 3818400,
+      "avgVolume20d": 3959965,
+      "marketCap": 276257472512,
+      "pe": 33.2,
       "technicals": {
-        "rsi14": 60.7,
-        "sma20": 199.17,
-        "sma50": 194.42,
-        "sma200": 193.96,
-        "ema12": 202.3,
-        "ema26": 199.49,
-        "macdLine": 2.8,
-        "macdSignal": 2.17,
-        "macdHistogram": 0.63,
-        "volumeRatio": 0.53
+        "rsi14": 59.92,
+        "sma20": 199.15,
+        "sma50": 194.41,
+        "sma200": 193.95,
+        "ema12": 202.24,
+        "ema26": 199.47,
+        "macdLine": 2.77,
+        "macdSignal": 2.16,
+        "macdHistogram": 0.61,
+        "volumeRatio": 0.96
       },
       "priceHistory5d": [
         206.26,
         203.16,
         203.59,
         205.62,
-        205.1
+        204.72
       ],
       "macdHistory5d": [
         1.04,
         0.876,
         0.74,
         0.729,
-        0.632
+        0.608
       ],
       "allocation": 3600,
       "portfolioPct": 8,
@@ -202,41 +202,41 @@
       "name": "RTX Corporation"
     },
     "NOC": {
-      "price": 577.31,
+      "price": 573.97,
       "previousClose": 572.13,
-      "change": 5.18,
-      "changePct": 0.91,
+      "change": 1.84,
+      "changePct": 0.32,
       "dayHigh": 578.6,
       "dayLow": 565.66,
-      "volume": 297654,
-      "avgVolume20d": 707262,
-      "marketCap": 82015256576,
-      "pe": 18.2,
+      "volume": 755800,
+      "avgVolume20d": 730170,
+      "marketCap": 81540751360,
+      "pe": 18.1,
       "technicals": {
-        "rsi14": 62.96,
-        "sma20": 557.59,
-        "sma50": 534.39,
-        "sma200": 566.57,
-        "ema12": 567.87,
-        "ema26": 556.5,
-        "macdLine": 11.37,
-        "macdSignal": 10.02,
-        "macdHistogram": 1.35,
-        "volumeRatio": 0.42
+        "rsi14": 61.52,
+        "sma20": 557.42,
+        "sma50": 534.32,
+        "sma200": 566.55,
+        "ema12": 567.36,
+        "ema26": 556.26,
+        "macdLine": 11.1,
+        "macdSignal": 9.96,
+        "macdHistogram": 1.14,
+        "volumeRatio": 1.04
       },
       "priceHistory5d": [
         586.8,
         575.09,
         573.85,
         572.13,
-        577.31
+        573.97
       ],
       "macdHistory5d": [
         3.454,
         2.964,
         2.344,
         1.638,
-        1.351
+        1.138
       ],
       "allocation": 3150,
       "portfolioPct": 7,
@@ -245,41 +245,41 @@
       "name": "Northrop Grumman"
     },
     "CRWD": {
-      "price": 234.6,
+      "price": 234.57,
       "previousClose": 246.37,
-      "change": -11.77,
-      "changePct": -4.78,
+      "change": -11.8,
+      "changePct": -4.79,
       "dayHigh": 249.87,
-      "dayLow": 234.11,
-      "volume": 5747769,
-      "avgVolume20d": 13153493,
-      "marketCap": 241777950720,
-      "pe": 1955.0,
+      "dayLow": 233.32,
+      "volume": 9288600,
+      "avgVolume20d": 13330535,
+      "marketCap": 241747034112,
+      "pe": 2132.5,
       "technicals": {
-        "rsi14": 48.35,
+        "rsi14": 48.34,
         "sma20": 234.28,
         "sma50": 243.31,
         "sma200": 185.1,
-        "ema12": 242.21,
+        "ema12": 242.2,
         "ema26": 239.05,
         "macdLine": 3.15,
         "macdSignal": 1.0,
-        "macdHistogram": 2.16,
-        "volumeRatio": 0.44
+        "macdHistogram": 2.15,
+        "volumeRatio": 0.7
       },
       "priceHistory5d": [
         267.31,
         245.47,
         257.23,
         246.37,
-        234.6
+        234.57
       ],
       "macdHistory5d": [
         5.716,
         4.776,
         4.702,
         3.721,
-        2.155
+        2.153
       ],
       "allocation": 3600,
       "portfolioPct": 8,
@@ -288,41 +288,41 @@
       "name": "CrowdStrike"
     },
     "CEG": {
-      "price": 233.46,
+      "price": 233.16,
       "previousClose": 242.32,
-      "change": -8.86,
-      "changePct": -3.66,
+      "change": -9.16,
+      "changePct": -3.78,
       "dayHigh": 240.91,
-      "dayLow": 233.38,
-      "volume": 2453808,
-      "avgVolume20d": 3376265,
-      "marketCap": 82086526976,
-      "pe": 18.8,
+      "dayLow": 232.91,
+      "volume": 4377600,
+      "avgVolume20d": 3472455,
+      "marketCap": 81981038592,
+      "pe": 18.7,
       "technicals": {
-        "rsi14": 40.13,
-        "sma20": 252.74,
+        "rsi14": 40.01,
+        "sma20": 252.72,
         "sma50": 261.95,
-        "sma200": 274.69,
-        "ema12": 246.21,
-        "ema26": 252.06,
-        "macdLine": -5.84,
+        "sma200": 274.68,
+        "ema12": 246.16,
+        "ema26": 252.03,
+        "macdLine": -5.87,
         "macdSignal": -4.74,
-        "macdHistogram": -1.11,
-        "volumeRatio": 0.73
+        "macdHistogram": -1.13,
+        "volumeRatio": 1.26
       },
       "priceHistory5d": [
         248.05,
         243.23,
         240.12,
         242.32,
-        233.46
+        233.16
       ],
       "macdHistory5d": [
         0.507,
         0.01,
         -0.463,
         -0.555,
-        -1.109
+        -1.128
       ],
       "allocation": 3150,
       "portfolioPct": 7,
@@ -331,41 +331,41 @@
       "name": "Constellation Energy"
     },
     "XOM": {
-      "price": 160.82,
+      "price": 161.01,
       "previousClose": 163.31,
-      "change": -2.49,
-      "changePct": -1.52,
+      "change": -2.3,
+      "changePct": -1.41,
       "dayHigh": 163.64,
       "dayLow": 160.04,
-      "volume": 6016097,
-      "avgVolume20d": 13230764,
-      "marketCap": 656040919040,
+      "volume": 11111700,
+      "avgVolume20d": 13485545,
+      "marketCap": 656795566080,
       "pe": 16.5,
       "technicals": {
-        "rsi14": 42.75,
-        "sma20": 162.23,
+        "rsi14": 43.11,
+        "sma20": 162.24,
         "sma50": 168.26,
         "sma200": 155.81,
-        "ema12": 162.12,
-        "ema26": 163.82,
-        "macdLine": -1.7,
-        "macdSignal": -2.15,
-        "macdHistogram": 0.45,
-        "volumeRatio": 0.45
+        "ema12": 162.15,
+        "ema26": 163.83,
+        "macdLine": -1.68,
+        "macdSignal": -2.14,
+        "macdHistogram": 0.46,
+        "volumeRatio": 0.82
       },
       "priceHistory5d": [
         162.3,
         162.15,
         162.74,
         163.31,
-        160.82
+        161.01
       ],
       "macdHistory5d": [
         0.275,
         0.363,
         0.46,
         0.555,
-        0.447
+        0.459
       ],
       "allocation": 2700,
       "portfolioPct": 6,
@@ -374,41 +374,41 @@
       "name": "Exxon Mobil"
     },
     "NEM": {
-      "price": 108.33,
+      "price": 107.53,
       "previousClose": 114.58,
-      "change": -6.25,
-      "changePct": -5.45,
-      "dayHigh": 113.29,
-      "dayLow": 108.01,
-      "volume": 3598955,
-      "avgVolume20d": 7293367,
-      "marketCap": 112578396160,
-      "pe": 12.7,
+      "change": -7.05,
+      "changePct": -6.15,
+      "dayHigh": 113.3,
+      "dayLow": 107.35,
+      "volume": 7835800,
+      "avgVolume20d": 7505210,
+      "marketCap": 111744442368,
+      "pe": 12.5,
       "technicals": {
-        "rsi14": 48.0,
-        "sma20": 107.24,
-        "sma50": 111.86,
+        "rsi14": 47.11,
+        "sma20": 107.2,
+        "sma50": 111.85,
         "sma200": 110.44,
-        "ema12": 109.64,
-        "ema26": 109.86,
-        "macdLine": -0.22,
-        "macdSignal": -1.25,
-        "macdHistogram": 1.04,
-        "volumeRatio": 0.49
+        "ema12": 109.52,
+        "ema26": 109.8,
+        "macdLine": -0.28,
+        "macdSignal": -1.27,
+        "macdHistogram": 0.99,
+        "volumeRatio": 1.04
       },
       "priceHistory5d": [
         114.43,
         112.52,
         111.36,
         114.58,
-        108.33
+        107.53
       ],
       "macdHistory5d": [
         1.182,
         1.32,
         1.283,
         1.415,
-        1.039
+        0.988
       ],
       "allocation": 2700,
       "portfolioPct": 6,
@@ -417,41 +417,41 @@
       "name": "Newmont Corporation"
     },
     "AMD": {
-      "price": 412.85,
+      "price": 407.45,
       "previousClose": 437.85,
-      "change": -25.0,
-      "changePct": -5.71,
+      "change": -30.4,
+      "changePct": -6.94,
       "dayHigh": 446.5,
-      "dayLow": 410.83,
-      "volume": 17040228,
-      "avgVolume20d": 37806421,
-      "marketCap": 683103485952,
-      "pe": 88.2,
+      "dayLow": 404.1,
+      "volume": 26625400,
+      "avgVolume20d": 38285680,
+      "marketCap": 674356527104,
+      "pe": 87.1,
       "technicals": {
-        "rsi14": 41.67,
-        "sma20": 462.86,
-        "sma50": 515.71,
-        "sma200": 444.75,
-        "ema12": 443.08,
-        "ema26": 466.46,
-        "macdLine": -23.38,
-        "macdSignal": -22.65,
-        "macdHistogram": -0.72,
-        "volumeRatio": 0.45
+        "rsi14": 41.05,
+        "sma20": 462.59,
+        "sma50": 515.6,
+        "sma200": 444.73,
+        "ema12": 442.25,
+        "ema26": 466.06,
+        "macdLine": -23.81,
+        "macdSignal": -22.74,
+        "macdHistogram": -1.07,
+        "volumeRatio": 0.7
       },
       "priceHistory5d": [
         451.14,
         428.69,
         418.96,
         437.85,
-        412.85
+        407.45
       ],
       "macdHistory5d": [
         2.354,
         1.011,
         -0.301,
         0.304,
-        -0.723
+        -1.068
       ],
       "allocation": 2700,
       "portfolioPct": 6,

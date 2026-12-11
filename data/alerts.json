@@ -1,28 +1,40 @@
 {
-  "lastUpdated": "2026-12-10T20:00:03.907201+00:00",
+  "lastUpdated": "2026-12-11T06:04:01.556858+00:00",
   "activeAlerts": [
     {
-      "id": "alert-nem-price_drop-20261210",
+      "id": "alert-nvda-price_drop-20261211",
+      "ticker": "NVDA",
+      "type": "price_drop",
+      "severity": "danger",
+      "titleHe": "NVDA — ירידת מחיר חריגה",
+      "messageHe": "NVDA ירדה 5.46% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -5.46,
+      "threshold": null,
+      "timestamp": "2026-12-11T06:03:51.522575+00:00",
+      "dismissed": false
+    },
+    {
+      "id": "alert-nem-price_drop-20261211",
       "ticker": "NEM",
       "type": "price_drop",
       "severity": "danger",
       "titleHe": "NEM — ירידת מחיר חריגה",
-      "messageHe": "NEM ירדה 5.45% היום. בדוק את הסיבה ושקול פעולה.",
-      "value": -5.45,
+      "messageHe": "NEM ירדה 6.15% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -6.15,
       "threshold": null,
-      "timestamp": "2026-12-10T20:00:02.498681+00:00",
+      "timestamp": "2026-12-11T06:03:59.808658+00:00",
       "dismissed": false
     },
     {
-      "id": "alert-amd-price_drop-20261210",
+      "id": "alert-amd-price_drop-20261211",
       "ticker": "AMD",
       "type": "price_drop",
       "severity": "danger",
       "titleHe": "AMD — ירידת מחיר חריגה",
-      "messageHe": "AMD ירדה 5.71% היום. בדוק את הסיבה ושקול פעולה.",
-      "value": -5.71,
+      "messageHe": "AMD ירדה 6.94% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -6.94,
       "threshold": null,
-      "timestamp": "2026-12-10T20:00:03.244941+00:00",
+      "timestamp": "2026-12-11T06:04:00.777649+00:00",
       "dismissed": false
     }
   ],
