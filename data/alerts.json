@@ -1,28 +1,16 @@
 {
-  "lastUpdated": "2026-12-12T10:14:41.830155+00:00",
+  "lastUpdated": "2026-12-14T21:23:37.532913+00:00",
   "activeAlerts": [
     {
-      "id": "alert-avgo-price_surge-20261212",
-      "ticker": "AVGO",
-      "type": "price_surge",
-      "severity": "info",
-      "titleHe": "AVGO — עלייה חדה",
-      "messageHe": "AVGO עלתה 8.72% היום. שקול לקחת רווחים חלקיים.",
-      "value": 8.72,
-      "threshold": null,
-      "timestamp": "2026-12-12T10:14:34.412395+00:00",
-      "dismissed": false
-    },
-    {
-      "id": "alert-xom-price_drop-20261212",
+      "id": "alert-xom-rsi_oversold-20261214",
       "ticker": "XOM",
-      "type": "price_drop",
-      "severity": "danger",
-      "titleHe": "XOM — ירידת מחיר חריגה",
-      "messageHe": "XOM ירדה 5.26% היום. בדוק את הסיבה ושקול פעולה.",
-      "value": -5.26,
-      "threshold": null,
-      "timestamp": "2026-12-12T10:14:39.497727+00:00",
+      "type": "rsi_oversold",
+      "severity": "opportunity",
+      "titleHe": "XOM — RSI באזור מכירת יתר",
+      "messageHe": "RSI ב-29.4 — אזור מכירת יתר. הזדמנות קנייה אפשרית.",
+      "value": 29.4,
+      "threshold": 30,
+      "timestamp": "2026-12-14T21:23:34.616077+00:00",
       "dismissed": false
     }
   ],
