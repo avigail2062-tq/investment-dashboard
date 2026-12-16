@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T15:32:54.675046+00:00",
+  "lastUpdated": "2026-12-16T21:19:50.005522+00:00",
   "activeAlerts": [
     {
       "id": "alert-xom-rsi_oversold-20261216",
@@ -7,10 +7,22 @@
       "type": "rsi_oversold",
       "severity": "opportunity",
       "titleHe": "XOM — RSI באזור מכירת יתר",
-      "messageHe": "RSI ב-24.8 — אזור מכירת יתר. הזדמנות קנייה אפשרית.",
-      "value": 24.8,
+      "messageHe": "RSI ב-25.8 — אזור מכירת יתר. הזדמנות קנייה אפשרית.",
+      "value": 25.8,
       "threshold": 30,
-      "timestamp": "2026-12-16T15:32:52.512008+00:00",
+      "timestamp": "2026-12-16T21:19:47.553530+00:00",
+      "dismissed": false
+    },
+    {
+      "id": "alert-amd-price_surge-20261216",
+      "ticker": "AMD",
+      "type": "price_surge",
+      "severity": "info",
+      "titleHe": "AMD — עלייה חדה",
+      "messageHe": "AMD עלתה 9.3% היום. שקול לקחת רווחים חלקיים.",
+      "value": 9.3,
+      "threshold": null,
+      "timestamp": "2026-12-16T21:19:49.257362+00:00",
       "dismissed": false
     }
   ],
