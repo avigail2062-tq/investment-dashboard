@@ -1,16 +1,28 @@
 {
-  "lastUpdated": "2026-12-15T14:45:56.216728+00:00",
+  "lastUpdated": "2026-12-16T00:37:27.670622+00:00",
   "activeAlerts": [
     {
-      "id": "alert-xom-rsi_oversold-20261215",
+      "id": "alert-nvda-rsi_oversold-20261216",
+      "ticker": "NVDA",
+      "type": "rsi_oversold",
+      "severity": "opportunity",
+      "titleHe": "NVDA — RSI באזור מכירת יתר",
+      "messageHe": "RSI ב-29.5 — אזור מכירת יתר. הזדמנות קנייה אפשרית.",
+      "value": 29.5,
+      "threshold": 30,
+      "timestamp": "2026-12-16T00:37:17.116213+00:00",
+      "dismissed": false
+    },
+    {
+      "id": "alert-xom-rsi_oversold-20261216",
       "ticker": "XOM",
       "type": "rsi_oversold",
       "severity": "opportunity",
       "titleHe": "XOM — RSI באזור מכירת יתר",
-      "messageHe": "RSI ב-27.9 — אזור מכירת יתר. הזדמנות קנייה אפשרית.",
-      "value": 27.9,
+      "messageHe": "RSI ב-25.1 — אזור מכירת יתר. הזדמנות קנייה אפשרית.",
+      "value": 25.1,
       "threshold": 30,
-      "timestamp": "2026-12-15T14:45:53.740134+00:00",
+      "timestamp": "2026-12-16T00:37:24.720907+00:00",
       "dismissed": false
     }
   ],

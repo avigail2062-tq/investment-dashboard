@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-15T14:45:43.471356+00:00",
+  "lastUpdated": "2026-12-16T00:37:12.405392+00:00",
   "signals": [
     {
       "ticker": "NVDA",
-      "signal": "SELL",
-      "signalHe": "מכירה",
-      "momentumScore": 2,
-      "confidence": "high",
-      "confidenceHe": "גבוהה",
+      "signal": "HOLD",
+      "signalHe": "החזק",
+      "momentumScore": 3,
+      "confidence": "medium",
+      "confidenceHe": "בינונית",
       "analysis": {
         "rsi": {
-          "value": 30.9,
-          "interpretation": "bearish",
-          "interpretationHe": "דובי"
+          "value": 29.5,
+          "interpretation": "oversold",
+          "interpretationHe": "מכירת יתר"
         },
         "macd": {
-          "histogram": -0.245,
+          "histogram": -0.496,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": false
@@ -28,23 +28,23 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.1,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 0.89,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
-      "support": 122.02,
+      "support": 119.11,
       "resistance": 171.23,
       "dayTradeIdea": {
-        "entry": 120.9,
-        "target": 128.44,
-        "stopLoss": 117.13,
+        "entry": 116.91,
+        "target": 124.6,
+        "stopLoss": 113.07,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 119.39,
-        "target": 142.01,
-        "stopLoss": 111.85,
+        "entry": 115.38,
+        "target": 138.43,
+        "stopLoss": 107.69,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
@@ -58,12 +58,12 @@
       "confidenceHe": "גבוהה",
       "analysis": {
         "rsi": {
-          "value": 58.5,
+          "value": 57.0,
           "interpretation": "neutral",
           "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": 4.041,
+          "histogram": 3.694,
           "trend": "bullish",
           "trendHe": "שורי",
           "crossover": false
@@ -76,167 +76,167 @@
           "trendHe": "ניטראלי"
         },
         "volume": {
-          "ratio": 0.09,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 0.95,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
       "support": 278.0,
       "resistance": 369.26,
       "dayTradeIdea": {
-        "entry": 350.52,
-        "target": 366.73,
-        "stopLoss": 342.42,
+        "entry": 345.06,
+        "target": 361.37,
+        "stopLoss": 336.9,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 347.28,
-        "target": 395.89,
-        "stopLoss": 331.08,
+        "entry": 341.79,
+        "target": 390.74,
+        "stopLoss": 325.48,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
     },
     {
       "ticker": "LMT",
-      "signal": "HOLD",
-      "signalHe": "החזק",
-      "momentumScore": 5,
-      "confidence": "low",
-      "confidenceHe": "נמוכה",
+      "signal": "SELL",
+      "signalHe": "מכירה",
+      "momentumScore": 2,
+      "confidence": "high",
+      "confidenceHe": "גבוהה",
       "analysis": {
         "rsi": {
-          "value": 55.3,
+          "value": 45.1,
           "interpretation": "neutral",
           "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": -0.557,
+          "histogram": -2.02,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": false
         },
         "movingAverages": {
-          "priceVsSma20": "above",
+          "priceVsSma20": "below",
           "priceVsSma50": "above",
           "sma20VsSma50": "above",
-          "trend": "bullish",
-          "trendHe": "שורי"
+          "trend": "neutral",
+          "trendHe": "ניטראלי"
         },
         "volume": {
-          "ratio": 0.03,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 1.24,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
       "support": 559.89,
       "resistance": 628.76,
       "dayTradeIdea": {
-        "entry": 607.45,
-        "target": 619.73,
-        "stopLoss": 601.31,
+        "entry": 584.19,
+        "target": 597.62,
+        "stopLoss": 577.48,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 604.99,
-        "target": 641.84,
-        "stopLoss": 592.71,
+        "entry": 581.51,
+        "target": 621.78,
+        "stopLoss": 568.08,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
     },
     {
       "ticker": "RTX",
-      "signal": "BUY",
-      "signalHe": "קנייה",
-      "momentumScore": 8,
-      "confidence": "high",
-      "confidenceHe": "גבוהה",
+      "signal": "HOLD",
+      "signalHe": "החזק",
+      "momentumScore": 4,
+      "confidence": "low",
+      "confidenceHe": "נמוכה",
       "analysis": {
         "rsi": {
-          "value": 60.8,
-          "interpretation": "bullish",
-          "interpretationHe": "שורי"
+          "value": 49.1,
+          "interpretation": "neutral",
+          "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": 0.344,
-          "trend": "bullish",
-          "trendHe": "שורי",
-          "crossover": false
+          "histogram": -0.05,
+          "trend": "bearish",
+          "trendHe": "דובי",
+          "crossover": true
         },
         "movingAverages": {
-          "priceVsSma20": "above",
+          "priceVsSma20": "below",
           "priceVsSma50": "above",
           "sma20VsSma50": "above",
-          "trend": "bullish",
-          "trendHe": "שורי"
+          "trend": "neutral",
+          "trendHe": "ניטראלי"
         },
         "volume": {
-          "ratio": 0.09,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 1.14,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
       "support": 189.58,
       "resistance": 209.77,
       "dayTradeIdea": {
-        "entry": 204.73,
-        "target": 208.4,
-        "stopLoss": 202.89,
-        "riskRewardRatio": 1.99
+        "entry": 198.46,
+        "target": 202.42,
+        "stopLoss": 196.48,
+        "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 203.99,
-        "target": 215.02,
-        "stopLoss": 200.31,
+        "entry": 197.67,
+        "target": 209.55,
+        "stopLoss": 193.71,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
     },
     {
       "ticker": "NOC",
-      "signal": "HOLD",
-      "signalHe": "החזק",
-      "momentumScore": 6,
-      "confidence": "low",
-      "confidenceHe": "נמוכה",
+      "signal": "SELL",
+      "signalHe": "מכירה",
+      "momentumScore": 3,
+      "confidence": "medium",
+      "confidenceHe": "בינונית",
       "analysis": {
         "rsi": {
-          "value": 61.6,
-          "interpretation": "bullish",
-          "interpretationHe": "שורי"
+          "value": 50.3,
+          "interpretation": "neutral",
+          "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": -0.02,
+          "histogram": -1.18,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": true
         },
         "movingAverages": {
-          "priceVsSma20": "above",
+          "priceVsSma20": "below",
           "priceVsSma50": "above",
           "sma20VsSma50": "above",
-          "trend": "bullish",
-          "trendHe": "שורי"
+          "trend": "neutral",
+          "trendHe": "ניטראלי"
         },
         "volume": {
-          "ratio": 0.05,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 0.93,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
       "support": 527.15,
       "resistance": 596.03,
       "dayTradeIdea": {
-        "entry": 573.08,
-        "target": 584.8,
-        "stopLoss": 567.22,
+        "entry": 554.67,
+        "target": 567.14,
+        "stopLoss": 548.43,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 570.74,
-        "target": 605.9,
-        "stopLoss": 559.02,
+        "entry": 552.17,
+        "target": 589.6,
+        "stopLoss": 539.7,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
@@ -250,12 +250,12 @@
       "confidenceHe": "גבוהה",
       "analysis": {
         "rsi": {
-          "value": 45.7,
+          "value": 47.6,
           "interpretation": "neutral",
           "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": -1.002,
+          "histogram": -0.711,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": false
@@ -268,7 +268,7 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.11,
+          "ratio": 0.63,
           "trend": "low",
           "trendHe": "נמוך"
         }
@@ -276,15 +276,15 @@
       "support": 194.7,
       "resistance": 278.37,
       "dayTradeIdea": {
-        "entry": 222.72,
-        "target": 237.61,
-        "stopLoss": 215.28,
+        "entry": 227.2,
+        "target": 242.37,
+        "stopLoss": 219.61,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 219.75,
-        "target": 264.41,
-        "stopLoss": 204.86,
+        "entry": 224.17,
+        "target": 269.67,
+        "stopLoss": 209.0,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
@@ -298,12 +298,12 @@
       "confidenceHe": "גבוהה",
       "analysis": {
         "rsi": {
-          "value": 47.4,
+          "value": 46.6,
           "interpretation": "neutral",
           "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": -0.679,
+          "histogram": -0.778,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": false
@@ -316,23 +316,23 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.05,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 1.23,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
       "support": 225.43,
       "resistance": 279.85,
       "dayTradeIdea": {
-        "entry": 240.79,
-        "target": 250.96,
-        "stopLoss": 235.7,
+        "entry": 239.17,
+        "target": 249.54,
+        "stopLoss": 233.98,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 238.75,
-        "target": 269.27,
-        "stopLoss": 228.58,
+        "entry": 237.09,
+        "target": 268.22,
+        "stopLoss": 226.72,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
@@ -346,12 +346,12 @@
       "confidenceHe": "בינונית",
       "analysis": {
         "rsi": {
-          "value": 27.9,
+          "value": 25.1,
           "interpretation": "oversold",
           "interpretationHe": "מכירת יתר"
         },
         "macd": {
-          "histogram": -0.895,
+          "histogram": -1.096,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": false
@@ -364,42 +364,42 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.07,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 1.12,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
-      "support": 148.24,
+      "support": 146.43,
       "resistance": 169.47,
       "dayTradeIdea": {
-        "entry": 148.93,
-        "target": 151.77,
-        "stopLoss": 147.5,
-        "riskRewardRatio": 1.99
+        "entry": 145.74,
+        "target": 148.7,
+        "stopLoss": 144.27,
+        "riskRewardRatio": 2.01
       },
       "swingTradeIdea": {
-        "entry": 148.36,
-        "target": 156.9,
-        "stopLoss": 145.51,
+        "entry": 145.15,
+        "target": 154.01,
+        "stopLoss": 142.2,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
     },
     {
       "ticker": "NEM",
-      "signal": "HOLD",
-      "signalHe": "החזק",
-      "momentumScore": 4,
-      "confidence": "low",
-      "confidenceHe": "נמוכה",
+      "signal": "SELL",
+      "signalHe": "מכירה",
+      "momentumScore": 3,
+      "confidence": "medium",
+      "confidenceHe": "בינונית",
       "analysis": {
         "rsi": {
-          "value": 43.7,
+          "value": 42.3,
           "interpretation": "neutral",
           "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": -0.045,
+          "histogram": -0.115,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": true
@@ -412,25 +412,25 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.05,
-          "trend": "low",
-          "trendHe": "נמוך"
+          "ratio": 0.76,
+          "trend": "normal",
+          "trendHe": "רגיל"
         }
       },
       "support": 93.66,
       "resistance": 115.23,
       "dayTradeIdea": {
-        "entry": 103.02,
-        "target": 106.76,
-        "stopLoss": 101.15,
-        "riskRewardRatio": 2.0
+        "entry": 101.92,
+        "target": 105.69,
+        "stopLoss": 100.03,
+        "riskRewardRatio": 1.99
       },
       "swingTradeIdea": {
-        "entry": 102.27,
-        "target": 113.5,
-        "stopLoss": 98.53,
+        "entry": 101.16,
+        "target": 112.49,
+        "stopLoss": 97.39,
         "timeframeHe": "5-10 ימי מסחר",
-        "riskRewardRatio": 3.0
+        "riskRewardRatio": 3.01
       }
     },
     {
@@ -442,12 +442,12 @@
       "confidenceHe": "גבוהה",
       "analysis": {
         "rsi": {
-          "value": 43.1,
+          "value": 43.0,
           "interpretation": "neutral",
           "interpretationHe": "ניטראלי"
         },
         "macd": {
-          "histogram": -0.661,
+          "histogram": -0.689,
           "trend": "bearish",
           "trendHe": "דובי",
           "crossover": false
@@ -460,7 +460,7 @@
           "trendHe": "דובי"
         },
         "volume": {
-          "ratio": 0.08,
+          "ratio": 0.68,
           "trend": "low",
           "trendHe": "נמוך"
         }
@@ -468,27 +468,27 @@
       "support": 370.4,
       "resistance": 555.01,
       "dayTradeIdea": {
-        "entry": 406.77,
-        "target": 438.31,
-        "stopLoss": 391.0,
+        "entry": 406.16,
+        "target": 438.26,
+        "stopLoss": 390.11,
         "riskRewardRatio": 2.0
       },
       "swingTradeIdea": {
-        "entry": 400.47,
-        "target": 495.08,
-        "stopLoss": 368.93,
+        "entry": 399.74,
+        "target": 496.05,
+        "stopLoss": 367.64,
         "timeframeHe": "5-10 ימי מסחר",
         "riskRewardRatio": 3.0
       }
     }
   ],
   "marketSentiment": {
-    "vix": 23.48,
+    "vix": 25.4,
     "vixInterpretation": "elevated",
     "vixInterpretationHe": "מוגבר",
-    "sp500Trend": "neutral",
-    "sp500TrendHe": "ניטראלי",
-    "overallSignal": "neutral",
-    "overallSignalHe": "ניטראלי"
+    "sp500Trend": "bearish",
+    "sp500TrendHe": "דובי",
+    "overallSignal": "bearish",
+    "overallSignalHe": "פסימי"
   }
 }
