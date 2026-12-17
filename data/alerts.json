@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-17T11:10:15.256811+00:00",
+  "lastUpdated": "2026-12-17T18:00:29.072622+00:00",
   "activeAlerts": [
     {
-      "id": "alert-xom-rsi_oversold-20261217",
-      "ticker": "XOM",
-      "type": "rsi_oversold",
-      "severity": "opportunity",
-      "titleHe": "XOM — RSI באזור מכירת יתר",
-      "messageHe": "RSI ב-25.8 — אזור מכירת יתר. הזדמנות קנייה אפשרית.",
-      "value": 25.8,
-      "threshold": 30,
-      "timestamp": "2026-12-17T11:10:12.898023+00:00",
+      "id": "alert-nvda-price_surge-20261217",
+      "ticker": "NVDA",
+      "type": "price_surge",
+      "severity": "info",
+      "titleHe": "NVDA — עלייה חדה",
+      "messageHe": "NVDA עלתה 10.83% היום. שקול לקחת רווחים חלקיים.",
+      "value": 10.83,
+      "threshold": null,
+      "timestamp": "2026-12-17T18:00:19.814904+00:00",
       "dismissed": false
     },
     {
@@ -19,10 +19,10 @@
       "type": "price_surge",
       "severity": "info",
       "titleHe": "AMD — עלייה חדה",
-      "messageHe": "AMD עלתה 9.3% היום. שקול לקחת רווחים חלקיים.",
-      "value": 9.3,
+      "messageHe": "AMD עלתה 9.74% היום. שקול לקחת רווחים חלקיים.",
+      "value": 9.74,
       "threshold": null,
-      "timestamp": "2026-12-17T11:10:14.587538+00:00",
+      "timestamp": "2026-12-17T18:00:28.362775+00:00",
       "dismissed": false
     }
   ],
