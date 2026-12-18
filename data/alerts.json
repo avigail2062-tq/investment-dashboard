@@ -1,5 +1,18 @@
 {
-  "lastUpdated": "2026-12-18T17:49:39.327089+00:00",
-  "activeAlerts": [],
+  "lastUpdated": "2026-12-18T22:59:43.526286+00:00",
+  "activeAlerts": [
+    {
+      "id": "alert-avgo-volume_spike-20261218",
+      "ticker": "AVGO",
+      "type": "volume_spike",
+      "severity": "info",
+      "titleHe": "AVGO — נפח מסחר חריג",
+      "messageHe": "נפח מסחר גבוה פי 2.61 מהממוצע. עקוב אחרי התפתחויות.",
+      "value": 2.61,
+      "threshold": null,
+      "timestamp": "2026-12-18T22:59:35.083974+00:00",
+      "dismissed": false
+    }
+  ],
   "alertHistory": []
 }
