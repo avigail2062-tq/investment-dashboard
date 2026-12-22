@@ -1,5 +1,18 @@
 {
-  "lastUpdated": "2026-12-22T01:45:36.230868+00:00",
-  "activeAlerts": [],
+  "lastUpdated": "2026-12-22T11:57:14.423650+00:00",
+  "activeAlerts": [
+    {
+      "id": "alert-avgo-ma_crossover_bullish-20261222",
+      "ticker": "AVGO",
+      "type": "ma_crossover_bullish",
+      "severity": "info",
+      "titleHe": "AVGO — חציית ממוצעים שורית",
+      "messageHe": "SMA20 חצה מעל SMA50 — סימן שורי. שקול הגדלת פוזיציה.",
+      "value": null,
+      "threshold": null,
+      "timestamp": "2026-12-22T11:57:06.781359+00:00",
+      "dismissed": false
+    }
+  ],
   "alertHistory": []
 }
