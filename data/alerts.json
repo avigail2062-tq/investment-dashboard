@@ -1,16 +1,28 @@
 {
-  "lastUpdated": "2026-12-22T11:57:14.423650+00:00",
+  "lastUpdated": "2026-12-22T19:34:03.535432+00:00",
   "activeAlerts": [
     {
-      "id": "alert-avgo-ma_crossover_bullish-20261222",
-      "ticker": "AVGO",
+      "id": "alert-crwd-ma_crossover_bullish-20261222",
+      "ticker": "CRWD",
       "type": "ma_crossover_bullish",
       "severity": "info",
-      "titleHe": "AVGO — חציית ממוצעים שורית",
+      "titleHe": "CRWD — חציית ממוצעים שורית",
       "messageHe": "SMA20 חצה מעל SMA50 — סימן שורי. שקול הגדלת פוזיציה.",
       "value": null,
       "threshold": null,
-      "timestamp": "2026-12-22T11:57:06.781359+00:00",
+      "timestamp": "2026-12-22T19:33:58.172411+00:00",
+      "dismissed": false
+    },
+    {
+      "id": "alert-amd-price_drop-20261222",
+      "ticker": "AMD",
+      "type": "price_drop",
+      "severity": "danger",
+      "titleHe": "AMD — ירידת מחיר חריגה",
+      "messageHe": "AMD ירדה 6.17% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -6.17,
+      "threshold": null,
+      "timestamp": "2026-12-22T19:34:02.707014+00:00",
       "dismissed": false
     }
   ],
