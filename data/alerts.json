@@ -1,5 +1,30 @@
 {
-  "lastUpdated": "2026-12-23T11:44:06.413609+00:00",
-  "activeAlerts": [],
+  "lastUpdated": "2026-12-23T19:14:53.463196+00:00",
+  "activeAlerts": [
+    {
+      "id": "alert-crwd-ma_crossover_bullish-20261223",
+      "ticker": "CRWD",
+      "type": "ma_crossover_bullish",
+      "severity": "info",
+      "titleHe": "CRWD — חציית ממוצעים שורית",
+      "messageHe": "SMA20 חצה מעל SMA50 — סימן שורי. שקול הגדלת פוזיציה.",
+      "value": null,
+      "threshold": null,
+      "timestamp": "2026-12-23T19:14:49.206655+00:00",
+      "dismissed": false
+    },
+    {
+      "id": "alert-amd-price_drop-20261223",
+      "ticker": "AMD",
+      "type": "price_drop",
+      "severity": "danger",
+      "titleHe": "AMD — ירידת מחיר חריגה",
+      "messageHe": "AMD ירדה 5.27% היום. בדוק את הסיבה ושקול פעולה.",
+      "value": -5.27,
+      "threshold": null,
+      "timestamp": "2026-12-23T19:14:52.749316+00:00",
+      "dismissed": false
+    }
+  ],
   "alertHistory": []
 }
